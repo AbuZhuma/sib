@@ -14,6 +14,7 @@ pub mod network;
 pub mod ports;
 pub mod processes;
 pub mod security;
+pub mod sensors;
 pub mod services;
 pub mod system;
 pub mod updates;
@@ -42,4 +43,5 @@ pub fn default_registry() -> ModuleRegistry {
         .register(deploy::DeployModule)
         .register(git::GitModule)
         .register(gpu::GpuModule)
+        .register(sensors::SensorsModule)
 }

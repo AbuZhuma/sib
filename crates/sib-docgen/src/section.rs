@@ -6,6 +6,7 @@ pub enum SectionId {
     Description,
     System,
     Resources,
+    Sensors,
     Processes,
     Services,
     Docker,
@@ -24,11 +25,12 @@ pub enum SectionId {
 }
 
 impl SectionId {
-    pub const ALL: [SectionId; 18] = [
+    pub const ALL: [SectionId; 19] = [
         SectionId::Findings,
         SectionId::Description,
         SectionId::System,
         SectionId::Resources,
+        SectionId::Sensors,
         SectionId::Alerts,
         SectionId::Security,
         SectionId::Anomalies,
@@ -50,6 +52,7 @@ impl SectionId {
             Self::Description => "description",
             Self::System => "system",
             Self::Resources => "resources",
+            Self::Sensors => "sensors",
             Self::Processes => "processes",
             Self::Services => "services",
             Self::Docker => "docker",

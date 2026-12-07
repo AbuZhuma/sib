@@ -12,6 +12,7 @@ mod ports;
 mod processes;
 mod resources;
 mod security;
+mod sensors;
 mod services;
 mod system;
 mod updates;
@@ -24,6 +25,7 @@ pub fn by_id(id: SectionId) -> Option<Box<dyn Section>> {
         SectionId::Description => Box::new(description::DescriptionSection),
         SectionId::System => Box::new(system::SystemSection),
         SectionId::Resources => Box::new(resources::ResourcesSection),
+        SectionId::Sensors => Box::new(sensors::SensorsSection),
         SectionId::Processes => Box::new(processes::ProcessesSection),
         SectionId::Services => Box::new(services::ServicesSection),
         SectionId::Docker => Box::new(docker::DockerSection),

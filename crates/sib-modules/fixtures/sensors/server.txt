@@ -1,0 +1,19 @@
+###hwmon
+k10temp	0000:00:18.3	temp1	Tctl	64125		
+k10temp	0000:00:18.3	temp3	Tccd1	58250		
+k10temp	0000:00:18.3	temp4	Tccd2	59000		
+k10temp	0000:80:18.3	temp1	Tctl	61875		
+k10temp	0000:80:18.3	temp3	Tccd1	56750		
+jc42	0-0018	temp1		38500	85000	95000
+jc42	0-0019	temp1		39250	85000	95000
+nvme	nvme0	temp1	Composite	44850	79850	84850
+mlx5	0000:41:00.0	temp1	asic	57000		
+ast	0000:c3:00.0	fan1		0		
+###thermal
+###nvidia
+###blocks
+loop0 nvme0n1 sda sdb
+###tools
+/usr/bin/ipmitool
+/usr/sbin/smartctl
+/dev/ipmi0

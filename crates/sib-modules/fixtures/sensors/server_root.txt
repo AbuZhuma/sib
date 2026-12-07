@@ -1,0 +1,16 @@
+###ipmi
+CPU1 Temp        | 01h | ok  |  3.1 | 64 degrees C
+CPU2 Temp        | 02h | ok  |  3.2 | 62 degrees C
+Inlet Temp       | 04h | ok  |  7.1 | 23 degrees C
+Exhaust Temp     | 05h | ok  |  7.1 | 38 degrees C
+DIMM A1 Temp     | 06h | ok  | 32.1 | 37 degrees C
+PS1 Temp         | 0Ah | ok  | 10.1 | 41 degrees C
+PS2 Temp         | 0Bh | ok  | 10.2 | 39 degrees C
+NIC Temp         | 0Ch | ok  | 11.1 | 55 degrees C
+Planar Temp      | 0Dh | ns  |  7.1 | No Reading
+FAN1             | 30h | ok  | 29.1 | 4200 RPM
+FAN2             | 31h | ok  | 29.2 | 4320 RPM
+FAN3             | 32h | ok  | 29.3 | 4080 RPM
+FAN4             | 33h | ns  | 29.4 | No Reading
+###smart
+sda	34

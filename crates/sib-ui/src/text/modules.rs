@@ -297,6 +297,12 @@ pub const PLOT_ANOM_PPS: &str = "Packets per second";
 pub const PLOT_GPU_UTIL: &str = "GPU load";
 pub const PLOT_GPU_MEM: &str = "GPU memory";
 pub const PLOT_GPU_TEMP: &str = "GPU temperature";
+pub const PLOT_SENSORS: &str = "Hottest sensor by part";
+
+pub const MODULE_SENSORS: &str = "Temperatures";
+pub const SENSORS_ALL: &str = "All sensors";
+pub const SENSORS_COUNT: &str = "sensors";
+pub const SENSORS_FANS: &str = "fans";
 
 pub const TAB_CHECKS: &str = "Checks";
 pub const MODULE_CHECKS: &str = "Your checks";

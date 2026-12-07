@@ -5,7 +5,7 @@ Linux server monitoring in one window. Nothing is installed on the server: the a
 ## What it does
 
 - **Servers.** Cards and a table, search and filters by status, environment and tags. A server is added by host, user and key. Without a key it uses ssh-agent and `~/.ssh`. Jump hosts and sudo are supported.
-- **19 modules.** System, CPU, memory, disks, network, processes, systemd services, Docker and Podman, ports and firewall, journal, users, updates, security, anomalies and DDoS, deploys, git, GPU, file manager, your own checks. A tab shows up only if the module works on that server and has data.
+- **20 modules.** System, CPU, memory, disks, temperatures (every hwmon sensor, thermal zones, IPMI for power supplies and the BMC, SMART for disks without drivetemp), network, processes, systemd services, Docker and Podman, ports and firewall, journal, users, updates, security, anomalies and DDoS, deploys, git, GPU, file manager, your own checks. A tab shows up only if the module works on that server and has data.
 - **Charts** with history in SQLite: raw points for 48 hours, per minute for 30 days, per hour for a year.
 - **Actions** with a confirmation dialog and a journal: ban an IP through fail2ban, nftables, iptables or ufw, stop a process, restart or stop a unit or a container. The dangerous ones ask you to type the server name.
 - **Alerts.** Ten built-in rules. Any of them can be edited, turned off or reset, and your own rules are added in the same place. Plus a baseline on the key metrics and desktop notifications.

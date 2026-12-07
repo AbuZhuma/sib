@@ -12,6 +12,7 @@ mod network;
 mod ports;
 mod processes;
 pub mod security;
+mod sensors;
 mod services;
 mod system;
 mod updates;
@@ -97,7 +98,7 @@ impl Tab {
     pub fn for_module(module: &str) -> Option<Self> {
         let tab = match module {
             "system" | "updates" | "connection" | "ping" => Tab::Summary,
-            "cpu" | "memory" | "disk" => Tab::Resources,
+            "cpu" | "memory" | "disk" | "sensors" => Tab::Resources,
             "network" => Tab::Network,
             "processes" => Tab::Processes,
             "ports" => Tab::Ports,
@@ -230,6 +231,7 @@ pub fn all() -> Vec<Box<dyn ModuleView>> {
         Box::new(cpu::CpuView),
         Box::new(memory::MemoryView),
         Box::new(disk::DiskView),
+        Box::new(sensors::SensorsView),
         Box::new(network::NetworkView),
         Box::new(processes::ProcessesView),
         Box::new(ports::PortsView),
@@ -270,6 +272,7 @@ pub fn short_label(id: ModuleId) -> &'static str {
         "deploy" => "dpl",
         "git" => "git",
         "gpu" => "gpu",
+        "sensors" => "sns",
         "checks" => "chk",
         "files" => "fil",
         other => other,

@@ -1,0 +1,41 @@
+###hwmon
+acpi_fan	PNP0C0B:00	fan1		0		
+acpitz	thermal_zone0	temp1		54000		
+nvme	nvme0	temp1	Composite	48850	82850	87850
+nvme	nvme0	temp2	Sensor 1	59850	65261850	
+nvme	nvme0	temp3	Sensor 2	48850	65261850	
+thinkpad	thinkpad_hwmon	temp1	CPU	54000		
+thinkpad	thinkpad_hwmon	temp3		44000		
+thinkpad	thinkpad_hwmon	temp4		0		
+thinkpad	thinkpad_hwmon	temp5		44000		
+thinkpad	thinkpad_hwmon	temp6		57000		
+thinkpad	thinkpad_hwmon	temp7		53000		
+thinkpad	thinkpad_hwmon	fan1		2870		
+iwlwifi_1	thermal_zone8	temp1		49000		
+coretemp	coretemp.0	temp10	Core 8	56000	100000	100000
+coretemp	coretemp.0	temp11	Core 9	54000	100000	100000
+coretemp	coretemp.0	temp12	Core 10	54000	100000	100000
+coretemp	coretemp.0	temp13	Core 11	56000	100000	100000
+coretemp	coretemp.0	temp14	Core 12	54000	100000	100000
+coretemp	coretemp.0	temp15	Core 13	52000	100000	100000
+coretemp	coretemp.0	temp16	Core 14	53000	100000	100000
+coretemp	coretemp.0	temp17	Core 15	52000	100000	100000
+coretemp	coretemp.0	temp1	Package id 0	52000	100000	100000
+coretemp	coretemp.0	temp2	Core 0	50000	100000	100000
+coretemp	coretemp.0	temp6	Core 4	47000	100000	100000
+###thermal
+acpitz	54000
+INT3400 Thermal	20000
+SEN1	44050
+TCPU	54050
+SEN2	44050
+TCPU_PCI	50000
+SEN3	57050
+SEN4	53050
+iwlwifi_1	49000
+x86_pkg_temp	50000
+###nvidia
+###blocks
+nvme0n1 zram0 
+###tools
+/usr/bin/smartctl
